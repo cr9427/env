@@ -98,7 +98,7 @@ zinit wait lucid for \
     OMZP::sudo \
     OMZP::kubectl \
     OMZP::command-not-found \
-  as"completion" \
+      as"completion" \
     OMZP::docker/completions/_docker \
     OMZP::docker-compose/_docker-compose
     
@@ -106,9 +106,7 @@ zinit wait lucid for \
 #    OMZP::colored-man-pages \ # das ist nicht uninteressant
 #    OMZP::colorize \
 #    OMZP::direnv \            # das probieren wir mal irgendwann aus
-#    OMZP::docker-compose \
 #    OMZP::docker-machine \
-#    OMZP::docker \
 #    OMZP::helm \
 #    OMZP::terraform \
 #    OMZP::tmux \
@@ -132,6 +130,8 @@ source ${HOME}/env/zsh/fzf.zsh
 source ${HOME}/env/zsh/k8s.zsh
 source ${HOME}/env/zsh/k9s.zsh
 source ${HOME}/env/zsh/xca.zsh
+source ${HOME}/env/zsh/gpg.zsh
+source ${HOME}/env/zsh/1password.zsh
 
 # Load completions
 #autoload -Uz _zinit
